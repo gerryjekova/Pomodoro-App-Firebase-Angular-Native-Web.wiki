@@ -1,5 +1,13 @@
 Welcome to the Pomodoro-App-Firebase-Angular-Native-Web wiki!
 
 
-Resources: 
-- https://ng-bootstrap.github.io/#/components/datepicker/overview
+Bootstrap Component Resources: 
+- [For the Calendar](https://ng-bootstrap.github.io/#/components/datepicker/overview)
+- [Flush Accordeon for To-Do lists Toggles](https://getbootstrap.com/docs/5.3/components/accordion/)
+- [Bootstrap Webpack How to Install](https://getbootstrap.com/docs/5.3/getting-started/webpack/)   
+- [Bootstrap Modals](https://getbootstrap.com/docs/5.3/components/modal/)   
+- []()   
+- []()   
+- []()   
+- []()   
+- []()   
